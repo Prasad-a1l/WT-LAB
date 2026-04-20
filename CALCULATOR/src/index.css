@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  background: #000000;
+  font-family: Arial;
+  color: white;
+}
+
+.container {
+  width: 500px;
+  margin: 90px auto;
+  text-align: center;
+}
+
+.display {
+  background: #282a2e;
+  padding: 25px;
+  font-size: 32px;
+  margin-bottom: 15px;
+  text-align: right;
+  border-radius: 10px;
+  min-height: 40px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 25px;
+  font-size: 32px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #303337;
+  color: white;
+}
+
+button:hover {
+  background: #496947;
+}
+
+.operator {
+  background: #5975b3;
+}
+
+.equals {
+  background: #71c18e;
+  grid-row: span 2;
+}
+
+.zero {
+  grid-column: span 2;
+  background: #9fa9a3;
+}
+
+.special {
+  background: #c46161;
+}

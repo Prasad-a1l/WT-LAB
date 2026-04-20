@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  background: #0f172a;
+  color: white;
+  font-family: Arial;
+}
+
+.container {
+  text-align: center;
+  padding: 30px;
+}
+
+select {
+  padding: 10px;
+  margin: 20px;
+  background: #56585c;
+  color: white;
+  border: none;
+}
+
+.circuit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  margin-top: 40px;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.switch {
+  text-align: center;
+}
+
+.toggle {
+  width: 50px;
+  height: 25px;
+  background: #454141;
+  border-radius: 20px;
+  cursor: pointer;
+  margin: auto;
+  position: relative;
+}
+
+.knob {
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 2.5px;
+  left: 3px;
+  transition: 0.3s;
+}
+
+.knob.on {
+  left: 27px;
+  background: limegreen;
+}
+
+.bulb {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  margin: auto;
+  transition: 0.3s;
+}

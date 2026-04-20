@@ -1,0 +1,32 @@
+<h2>Patient Dashboard</h2>
+
+<a href="/logout">Logout</a>
+
+<div style="display:flex;gap:20px">
+
+<div style="border:1px solid gray;padding:20px">
+<h3>Patient Info</h3>
+<p>Name: {{patient.name}}</p>
+<p>Age: {{patient.age}}</p>
+<p>Phone: {{patient.phone}}</p>
+</div>
+
+<div style="border:1px solid gray;padding:20px">
+<h3>Appointments</h3>
+
+{% for a in appointments %}
+<p>{{a.date}} - {{a.doctor}}</p>
+{% endfor %}
+
+</div>
+
+<div style="border:1px solid gray;padding:20px">
+<h3>Medical History</h3>
+
+{% for h in history %}
+<p>{{h.disease}}</p>
+{% endfor %}
+
+</div>
+
+</div>

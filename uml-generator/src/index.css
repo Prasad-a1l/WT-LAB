@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  background: linear-gradient(to right, #0f172a, #1e293b);
+  color: white;
+  font-family: Arial;
+}
+
+.container {
+  text-align: center;
+  padding: 30px;
+}
+
+.layout {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+}
+
+/* LEFT PANEL */
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.panel input,
+.panel select {
+  padding: 8px;
+  width: 200px;
+}
+
+button {
+  padding: 6px;
+  cursor: pointer;
+}
+
+/* RIGHT SIDE */
+.output {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* UML BOX */
+.uml {
+  width: 220px;
+  border: 2px solid white;
+}
+
+.title {
+  border-bottom: 2px solid white;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.section {
+  border-bottom: 1px solid white;
+  padding: 10px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+/* CODE */
+.code {
+  background: black;
+  padding: 15px;
+  width: 300px;
+  text-align: left;
+  font-family: monospace;
+}
